@@ -4,7 +4,7 @@ Virtual device groups for speedcontrol (fan) devices.
 
 ## Devices
 
-The plugin defines three Device types: Fan Group Full, Fan Group Simple, and Thermostat Assist.
+The plugin defines three Device types: Speedcontrol Fan Group, Relay Fan Group, and Thermostat Assist Fan Group.
 
 ### Speedcontrol Fan Group
 
